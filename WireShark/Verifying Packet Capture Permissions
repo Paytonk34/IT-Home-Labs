@@ -1,0 +1,23 @@
+# Verifying Packet Capture Permissions
+
+## Step 1: Inspect dumpcap permissions
+
+Command 1: ls -l /usr/bin/dumpcap
+
+Command 2: groups
+
+Command 3: getcap /usr/bin/dumpcap
+
+## What I learned:
+
+Wireshark group membership and dumpcap capabillities are recquired to be able to capture packets. 
+These settings allow dumpcap to perform the necessary capture operations without requiring the entire 
+Wireshark application to run as root. 
+
+## Skills Demonstrated:
+
+- Linux user and group administration
+- File permission 
+- Linux capabilities
+- Network packet capture configuration
+- Technical trouble shooting
