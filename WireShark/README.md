@@ -40,7 +40,7 @@ The goal of this lab is to develop practical networking knowledge, understand ho
 
  Examined TCP network traffic to better understand how devices establish and manage connections.
 
-- Areas explored:
+Areas explored:
 
 - TCP connection behavior.
 
@@ -54,7 +54,7 @@ The goal of this lab is to develop practical networking knowledge, understand ho
 
 Used Wireshark to capture and inspect network packets to better understand communication between devices.
 
-- Areas explored:
+Areas explored:
 
 - Packet inspection.
 
@@ -68,7 +68,7 @@ Used Wireshark to capture and inspect network packets to better understand commu
 
 Worked through configuration and permission issues during the Wireshark installation process.
 
-- Troubleshooting included:
+Troubleshooting included:
 
 - Investigating dumpcap permissions.
 
